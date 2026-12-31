@@ -63,7 +63,7 @@ jobs:
       # Step 4 – Apple
       enable-apple-tests: true
       package-name: "swift-snapshot-testing-Package"
-      xcode-version: '27.1'
+      xcode-version: '27.3'
       apple-tests-max-parallelization-width: '2'
       apple-tests-parallel-testing-worker-count: '2'
       apple-tests-timeout-minutes: 45
