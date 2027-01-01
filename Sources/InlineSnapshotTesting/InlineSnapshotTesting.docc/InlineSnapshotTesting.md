@@ -67,7 +67,9 @@ alone and the failure message says so.
 ### Essentials
 
 - ``assertInline(of:as:message:record:timeout:name:serialization:closureDescriptor:matches:fileID:file:function:line:column:)``
+- ``assertInline(of:as:message:record:timeout:name:serialization:closureDescriptor:matches:isolation:fileID:file:function:line:column:)``
 
 ### Writing a custom helper
 
 - ``SnapshotClosureDescriptor``
+- ``InlineSnapshot``
